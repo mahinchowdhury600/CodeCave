@@ -1,0 +1,261 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2685.3">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
+  </style>
+</head>
+<body>
+<p class="p1">&lt;!DOCTYPE html&gt;</p>
+<p class="p1">&lt;html lang="en"&gt;</p>
+<p class="p1">&lt;head&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;meta charset="UTF-8"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;title&gt;CODECAVE | Mess Manager Pro&lt;/title&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;script src="https://cdn.tailwindcss.com"&gt;&lt;/script&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&amp;display=swap" rel="stylesheet"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;style&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>body {<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: radial-gradient(circle at top left, #1e1b4b, #0f172a);<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: #f1f5f9;<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-family: 'Plus Jakarta Sans', sans-serif;<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>min-height: 100vh;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.glass-card {<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: rgba(30, 41, 59, 0.7);<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>backdrop-filter: blur(12px);<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>border: 1px solid rgba(255, 255, 255, 0.1);<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 20px;<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.neo-input {<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: rgba(15, 23, 42, 0.6) !important;<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>border: 1px solid #334155 !important;<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: #fff !important;<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>transition: all 0.3s;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.neo-input:focus { border-color: #6366f1 !important; box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.2); }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.tab-active { background: linear-gradient(to right, #6366f1, #a855f7); color: white; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>::-webkit-scrollbar { width: 6px; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>::-webkit-scrollbar-thumb { background: #334155; border-radius: 10px; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/style&gt;</p>
+<p class="p1">&lt;/head&gt;</p>
+<p class="p1">&lt;body class="p-4 md:p-10"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="max-w-6xl mx-auto"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="flex flex-col md:flex-row justify-between items-center mb-10 gap-6"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="text-center md:text-left"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;h1 class="text-5xl font-extrabold tracking-tighter bg-clip-text text-transparent bg-gradient-to-r from-indigo-400 to-purple-400"&gt;CODECAVE&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;p class="text-slate-400 font-medium mt-1"&gt;Smart Mess Expense Ecosystem • &lt;span id="currentMonthDisplay" class="text-indigo-300"&gt;&lt;/span&gt;&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="flex flex-wrap gap-3"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;button onclick="downloadBackup()" class="bg-slate-800 hover:bg-slate-700 px-4 py-2 rounded-xl text-sm font-bold border border-slate-700 transition"&gt;💾 Backup&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;label class="bg-slate-800 hover:bg-slate-700 px-4 py-2 rounded-xl text-sm font-bold border border-slate-700 cursor-pointer transition"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>📂 Restore &lt;input type="file" class="hidden" onchange="importBackup(event)"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;button onclick="showSection('tracker')" id="btnTracker" class="tab-btn tab-active px-6 py-2 rounded-xl text-sm font-bold shadow-lg transition"&gt;Tracker&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;button onclick="showSection('archives')" id="btnArchives" class="tab-btn bg-slate-800 px-6 py-2 rounded-xl text-sm font-bold border border-slate-700 transition"&gt;Archives&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div id="trackerSection" class="space-y-8 animate-in fade-in duration-500"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="grid grid-cols-1 md:grid-cols-3 gap-6"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="glass-card p-6 border-l-4 border-emerald-500"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;p class="text-xs uppercase tracking-widest text-slate-400 mb-1"&gt;Total Bazar&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;h3 id="statBazar" class="text-4xl font-black text-white"&gt;৳0&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="glass-card p-6 border-l-4 border-indigo-500"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;p class="text-xs uppercase tracking-widest text-slate-400 mb-1"&gt;Total Meals&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;h3 id="statMeals" class="text-4xl font-black text-white"&gt;0&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="glass-card p-6 border-l-4 border-amber-500"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;p class="text-xs uppercase tracking-widest text-slate-400 mb-1"&gt;Meal Rate&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;h3 id="statRate" class="text-4xl font-black text-amber-400"&gt;৳0.00&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="grid grid-cols-1 lg:grid-cols-3 gap-8"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="glass-card p-8"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;h2 class="text-xl font-bold mb-6 flex items-center gap-2"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;span class="w-2 h-6 bg-indigo-500 rounded-full"&gt;&lt;/span&gt; New Entry</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="space-y-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;input type="text" id="nameIn" placeholder="Member Name" class="neo-input w-full p-3 rounded-xl outline-none"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;input type="number" id="bazarIn" placeholder="Bazar Amount (৳)" class="neo-input w-full p-3 rounded-xl outline-none"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;select id="mealIn" class="neo-input w-full p-3 rounded-xl outline-none"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;option value="0"&gt;0 Meals&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;option value="1"&gt;1 Meal&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;option value="2"&gt;2 Meals&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/select&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;button onclick="saveEntry()" class="w-full bg-indigo-600 hover:bg-indigo-500 text-white py-4 rounded-xl font-extrabold shadow-xl shadow-indigo-900/20 transition-all transform active:scale-95"&gt;LOG DATA&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="lg:col-span-2 glass-card p-8"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="flex flex-col md:flex-row justify-between items-center mb-6 gap-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;h2 class="text-xl font-bold"&gt;Activity Log&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;input type="text" id="searchIn" onkeyup="render()" placeholder="🔍 Search member..." class="neo-input text-sm p-2 rounded-lg w-full md:w-64"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div id="logList" class="space-y-3 max-h-[350px] overflow-y-auto pr-2"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="glass-card p-8 overflow-hidden"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="flex flex-col md:flex-row justify-between items-center mb-8 gap-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;h2 class="text-2xl font-black"&gt;Monthly Settlement&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;button onclick="closeMonth()" class="bg-rose-600/20 hover:bg-rose-600 text-rose-400 hover:text-white px-6 py-2 rounded-xl font-bold text-xs border border-rose-600/50 transition"&gt;RESET &amp; ARCHIVE MONTH&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="overflow-x-auto"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;table class="w-full text-left"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;thead&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;tr class="text-slate-500 text-xs uppercase tracking-tighter border-b border-slate-800"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;th class="pb-4"&gt;Member&lt;/th&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;th class="pb-4"&gt;Total Paid&lt;/th&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;th class="pb-4"&gt;Meals&lt;/th&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;th class="pb-4 text-right"&gt;Net Balance&lt;/th&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/thead&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;tbody id="summaryTable" class="divide-y divide-slate-800"&gt;&lt;/tbody&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/table&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div id="archivesSection" class="hidden animate-in slide-in-from-bottom-5 duration-500"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="glass-card p-8"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;h2 class="text-3xl font-black mb-10 bg-clip-text text-transparent bg-gradient-to-r from-amber-400 to-orange-400"&gt;Vaulted Reports&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div id="archiveContainer" class="grid grid-cols-1 md:grid-cols-2 gap-6"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;script&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>let currentMonth = new Date().toLocaleString('default', { month: 'long', year: 'numeric' });</p>
+<p class="p1"><span class="Apple-converted-space">        </span>document.getElementById('currentMonthDisplay').innerText = currentMonth;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>function getDB() {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>return JSON.parse(localStorage.getItem('codecaveDB')) || { activeMonth: currentMonth, logs: [], archives: [] };</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>function saveDB(db) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>localStorage.setItem('codecaveDB', JSON.stringify(db));</p>
+<p class="p1"><span class="Apple-converted-space">            </span>render();</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>function saveEntry() {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const name = document.getElementById('nameIn').value.trim();</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const bazar = parseFloat(document.getElementById('bazarIn').value) || 0;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const meals = parseFloat(document.getElementById('mealIn').value) || 0;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>if(!name) return;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>const db = getDB();</p>
+<p class="p1"><span class="Apple-converted-space">            </span>db.logs.push({ name, bazar, meals, date: new Date().toLocaleDateString(), time: new Date().toLocaleTimeString([], {hour: '2-digit', minute:'2-digit'}) });</p>
+<p class="p1"><span class="Apple-converted-space">            </span>saveDB(db);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('nameIn').value = ""; document.getElementById('bazarIn').value = "";</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>function closeMonth() {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const db = getDB();</p>
+<p class="p1"><span class="Apple-converted-space">            </span>if(db.logs.length === 0 || !confirm("Seal this month's records?")) return;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const summary = calculateLogic(db.logs);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>db.archives.push({ month: db.activeMonth, summary: summary, date: new Date().toLocaleDateString() });</p>
+<p class="p1"><span class="Apple-converted-space">            </span>db.logs = []; db.activeMonth = new Date().toLocaleString('default', { month: 'long', year: 'numeric' });</p>
+<p class="p1"><span class="Apple-converted-space">            </span>saveDB(db);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>function calculateLogic(logs) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>let totalB = 0, totalM = 0;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const members = {};</p>
+<p class="p1"><span class="Apple-converted-space">            </span>logs.forEach(l =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>totalB += l.bazar; totalM += l.meals;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>if(!members[l.name]) members[l.name] = { paid: 0, meals: 0 };</p>
+<p class="p1"><span class="Apple-converted-space">                </span>members[l.name].paid += l.bazar;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>members[l.name].meals += l.meals;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>});</p>
+<p class="p1"><span class="Apple-converted-space">            </span>return { totalB, totalM, rate: totalM &gt; 0 ? totalB / totalM : 0, members };</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>function render() {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const db = getDB();</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const searchTerm = document.getElementById('searchIn').value.toLowerCase();</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const logic = calculateLogic(db.logs);</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('statBazar').innerText = `৳${logic.totalB}`;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('statMeals').innerText = logic.totalM;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('statRate').innerText = `৳${logic.rate.toFixed(2)}`;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>const logList = document.getElementById('logList');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>logList.innerHTML = db.logs.filter(l =&gt; l.name.toLowerCase().includes(searchTerm)).map(l =&gt; `</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="flex justify-between items-center p-4 bg-slate-900/50 rounded-2xl border border-slate-800"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;p class="font-bold text-white"&gt;${l.name}&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;p class="text-[10px] text-slate-500 uppercase font-bold tracking-widest"&gt;${l.date} • ${l.time}&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="text-right"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;p class="text-emerald-400 font-bold"&gt;৳${l.bazar}&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;p class="text-indigo-400 text-xs"&gt;${l.meals} Meals&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>`).reverse().join('') || '&lt;p class="text-center py-10 text-slate-600"&gt;No matching records found.&lt;/p&gt;';</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>const tbody = document.getElementById('summaryTable');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>tbody.innerHTML = Object.keys(logic.members).map(name =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>const m = logic.members[name];</p>
+<p class="p1"><span class="Apple-converted-space">                </span>const balance = m.paid - (m.meals * logic.rate);</p>
+<p class="p1"><span class="Apple-converted-space">                </span>return `&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;td class="py-5 font-bold text-white"&gt;${name}&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;td class="py-5 text-slate-300"&gt;৳${m.paid}&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;td class="py-5 text-slate-300"&gt;${m.meals}&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;td class="py-5 text-right font-black ${balance &gt;= 0 ? 'text-emerald-400' : 'text-rose-400'}"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>${balance &gt;= 0 ? 'TAKE ৳' + balance.toFixed(2) : 'PAY ৳' + Math.abs(balance).toFixed(2)}</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/tr&gt;`;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}).join('');</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>const archCont = document.getElementById('archiveContainer');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>archCont.innerHTML = db.archives.map(a =&gt; `</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="p-6 bg-slate-900/80 rounded-3xl border border-slate-700 shadow-xl"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;h3 class="text-xl font-black text-indigo-400 mb-4"&gt;${a.month}&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="grid grid-cols-2 gap-4 text-xs mb-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="bg-slate-800 p-2 rounded-lg"&gt;Rate: ৳${a.summary.rate.toFixed(2)}&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="bg-slate-800 p-2 rounded-lg"&gt;Total Bazar: ৳${a.summary.totalB}&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="space-y-1 opacity-70 text-xs"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>${Object.keys(a.summary.members).slice(0, 3).map(n =&gt; `• ${n}: ${a.summary.members[n].meals} meals`).join('&lt;br&gt;')}...</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>`).reverse().join('') || '&lt;p class="text-slate-600 italic"&gt;Vault is currently empty.&lt;/p&gt;';</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>function downloadBackup() {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const dataStr = "data:text/json;charset=utf-8," + encodeURIComponent(JSON.stringify(getDB()));</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const dl = document.createElement('a');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>dl.setAttribute("href", dataStr);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>dl.setAttribute("download", `CODECAVE_BACKUP_${new Date().toISOString().slice(0,10)}.json`);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>dl.click();</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>function importBackup(e) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const reader = new FileReader();</p>
+<p class="p1"><span class="Apple-converted-space">            </span>reader.onload = (event) =&gt; { saveDB(JSON.parse(event.target.result)); alert("System Restored!"); };</p>
+<p class="p1"><span class="Apple-converted-space">            </span>reader.readAsText(e.target.files[0]);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>function showSection(sect) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('trackerSection').classList.toggle('hidden', sect !== 'tracker');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('archivesSection').classList.toggle('hidden', sect !== 'archives');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('btnTracker').className = `px-6 py-2 rounded-xl text-sm font-bold transition ${sect === 'tracker' ? 'tab-active' : 'bg-slate-800'}`;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('btnArchives').className = `px-6 py-2 rounded-xl text-sm font-bold transition ${sect === 'archives' ? 'tab-active' : 'bg-slate-800'}`;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>render();</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/script&gt;</p>
+<p class="p1">&lt;/body&gt;</p>
+<p class="p1">&lt;/html&gt;</p>
+</body>
+</html>
